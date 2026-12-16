@@ -1,0 +1,197 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f6fc;
+    color: #263746;
+    font-size: 18px;
+}
+
+header {
+    background: white;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 3px 8px #ccc;
+    position: sticky;
+    top: 0;
+}
+
+nav button {
+    background: #173e65;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    margin: 0 7px;
+    border-radius: 7px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+nav button:hover {
+    background: #3183b5;
+}
+
+main {
+    width: 80%;
+    max-width: 1400px;
+    margin: 45px auto;
+}
+
+.page {
+    display: none;
+    background: white;
+    padding: 40px 45px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #ddd;
+    min-height: 400px;
+}
+
+.page.active {
+    display: block;
+}
+
+h1, h2 {
+    color: #173e65;
+}
+
+h2 {
+    border-bottom: 3px solid #3183b5;
+    padding-bottom: 12px;
+}
+
+h3 {
+    color: #3183b5;
+    margin-top: 25px;
+}
+
+p, li, td, th {
+    line-height: 1.8;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.intro h1 {
+    color: #3183b5;
+    font-size: 38px;
+}
+
+.intro p {
+    font-size: 23px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #bdcbd6;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background: #e2edf8;
+    color: #173e65;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.action {
+    background: #173e65;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+.action:hover {
+    background: #3183b5;
+}
+
+form label {
+    display: block;
+    font-weight: bold;
+    margin: 18px 0 8px;
+}
+
+form input, form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #bdcbd6;
+    border-radius: 5px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+form textarea {
+    height: 130px;
+    resize: vertical;
+}
+
+@media(max-width: 650px) {
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .page {
+        padding: 22px 16px;
+    }
+
+    nav {
+        padding: 12px 5px;
+    }
+
+    nav button {
+        padding: 10px;
+        margin: 3px;
+        font-size: 14px;
+    }
+
+    table {
+        font-size: 13px;
+    }
+
+    td, th {
+        padding: 6px;
+        overflow-wrap: anywhere;
+    }
+}
+
+@media print {
+    header, .action {
+        display: none !important;
+    }
+
+    body {
+        background: white;
+    }
+
+    main {
+        width: 100%;
+        margin: 0;
+    }
+
+    .page {
+        display: none !important;
+        box-shadow: none;
+    }
+
+    .page.printing {
+        display: block !important;
+    }
+}

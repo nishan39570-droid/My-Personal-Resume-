@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nisha MB - Personal Website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <button onclick="showPage('home')">Home</button>
+        <button onclick="showPage('resume')">Resume</button>
+        <button onclick="showPage('biodata')">Bio-data</button>
+        <button onclick="showPage('contact')">Contact</button>
+    </nav>
+</header>
+
+<main>
+
+    <!-- HOME -->
+    <section id="home" class="page active">
+        <div class="intro">
+            <h2>Hello, I am</h2>
+            <h1>Nisha MB</h1>
+            <p>B.E. Computer Science, 3rd Year</p>
+        </div>
+
+        <h2>About Me</h2>
+        <p>
+            I am a passionate Computer Science Engineering student.
+            I enjoy learning new skills, working on projects,
+            solving problems, and continuously improving my
+            technical knowledge.
+        </p>
+    </section>
+
+    <!-- RESUME -->
+    <section id="resume" class="page">
+        <h2>My Resume</h2>
+
+        <h3>Personal Profile</h3>
+        <p><b>Name:</b> Nisha MB</p>
+        <p><b>Course:</b> Bachelor of Engineering (B.E.)</p>
+        <p><b>College:</b> SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</p>
+
+        <h3>Career Objective</h3>
+        <p>
+            To obtain a challenging opportunity in Computer Science
+            Engineering where I can apply my technical knowledge,
+            improve my programming skills, learn emerging technologies,
+            and contribute to organizational growth.
+        </p>
+
+        <h3>Educational Qualification</h3>
+        <table>
+            <tr>
+                <th>Qualification</th>
+                <th>Institution</th>
+            </tr>
+            <tr>
+                <td>B.E.</td>
+                <td>SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</td>
+            </tr>
+            <tr>
+                <td>PUC</td>
+                <td>SHRI BHUVANENDRA COLLEGE</td>
+            </tr>
+        </table>
+
+        <h3>Technical Skills</h3>
+        <ul>
+            <li>HTML and CSS</li>
+            <li>Basic JavaScript</li>
+            <li>Python Programming</li>
+            <li>SQL Basics</li>
+        </ul>
+
+        <h3>Academic Projects</h3>
+        <ul>
+            <li>Bank Management System</li>
+            <li>Event Planner and QR Attendance Management System</li>
+        </ul>
+
+        <h3>Strengths</h3>
+        <ul>
+            <li>Quick Learning</li>
+            <li>Teamwork</li>
+            <li>Problem Solving</li>
+            <li>Time Management</li>
+        </ul>
+
+        <button class="action" onclick="printPage('resume')">Print Resume</button>
+    </section>
+
+    <!-- BIO-DATA -->
+    <section id="biodata" class="page">
+        <h2>My Bio-data</h2>
+
+        <table>
+            <tr><th>Particulars</th><th>Details</th></tr>
+            <tr><td>Name</td><td>Nisha MB</td></tr>
+            <tr><td>Date of Birth</td><td>17/08/2006</td></tr>
+            <tr><td>Gender</td><td>Female</td></tr>
+            <tr><td>Nationality</td><td>Indian</td></tr>
+            <tr><td>Course</td><td>Bachelor of Engineering</td></tr>
+            <tr><td>College</td><td>SHRI MADHWA VADIRAJA INSTITUTE OF TECHNOLOGY AND MANAGEMENT</td></tr>
+            <tr><td>Languages Known</td><td>English, Kannada</td></tr>
+            <tr><td>Address</td><td>Chikkamagaluru, Karnataka</td></tr>
+        </table>
+
+        <button class="action" onclick="printPage('biodata')">Print Bio-data</button>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="page">
+        <h2>Contact Me</h2>
+
+        <form onsubmit="submitForm(event)">
+            <label>Your Name</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Phone Number</label>
+            <input type="tel" placeholder="Enter your phone number"
+                   pattern="[0-9]{10}" required>
+
+            <label>Message</label>
+            <textarea placeholder="Write your message" required></textarea>
+
+            <button type="submit" class="action">Submit</button>
+        </form>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
